@@ -1,3 +1,11 @@
 .DS_Store
 __pycache__
 *.db
+# Gesundheitsdaten nie committen (Repo ist öffentlich)
+export.xml
+export.zip
+apple_health_export/
+# Generierte Reel-Medien bleiben lokal
+reels/clips/
+reels/out/
+*.mp4
