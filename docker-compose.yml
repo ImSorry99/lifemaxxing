@@ -1,0 +1,12 @@
+services:
+  web:
+    build: ./landing
+    depends_on:
+      - api
+  api:
+    build: ./api
+    volumes:
+      - waitlist-data:/app/data
+
+volumes:
+  waitlist-data:
